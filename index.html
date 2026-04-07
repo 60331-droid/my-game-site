@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Game Hub</title>
+  <style>
+    body {
+      background-color: #0f172a;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 10px;
+      border-radius: 12px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>🎮 My Game Hub 🎮</h1>
+
+<div class="grid">
+
+  <div class="card">
+    <a href="game1.html">
+      <img src="https://via.placeholder.com/200">
+      <h3>Game 1</h3>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="game2.html">
+      <img src="https://via.placeholder.com/200">
+      <h3>Game 2</h3>
+    </a>
+  </div>
+
+</div>
+
+</body>
+</html>
